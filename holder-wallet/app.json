@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "DID VC Holder Wallet",
+    "slug": "did-vc-holder-wallet",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": ["expo-secure-store"],
+    "ios": { "supportsTablet": true },
+    "android": { "package": "com.example.didvcholder" }
+  }
+}
+
